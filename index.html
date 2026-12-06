@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nachiket Bhatt</title>
+  <meta
+    name="description"
+    content="Nachiket Bhatt — Senior Research Engineer at NVIDIA working on AI agents, multi-model orchestration, and LLM inference systems."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (saved === "dark" || (!saved && prefersDark)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="top-bar" aria-hidden="true"></div>
+
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <h1>Nachiket Bhatt</h1>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme">
+          Dark
+        </button>
+      </div>
+      <p class="subtitle">Senior Research Engineer at NVIDIA &middot; San Jose, CA</p>
+      <nav class="contact-links" aria-label="Links">
+        <a href="mailto:nachiket.bhatt@outlook.com">nachiket.bhatt@outlook.com</a>
+        <span class="sep">/</span>
+        <a href="https://www.linkedin.com/in/nachiket-bhatt-213b0b177/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="sep">/</span>
+        <a href="https://github.com/nachidb9" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="about" aria-labelledby="about-heading">
+        <h2 class="section-label" id="about-heading">About</h2>
+        <p>
+          I build systems and train models that make AI agents faster, cheaper, and more capable.
+          At <strong>NVIDIA</strong>, my work spans agent optimization, multi-model routing,
+          test-time scaling, and evaluation, combining empirical ML research with hands-on
+          engineering in Rust and Python.
+        </p>
+        <p>
+          Previously, I worked on production LLM inference and distributed serving across
+          <strong>NVIDIA NIM</strong>, <strong>NVIDIA Dynamo</strong>, TensorRT-LLM, vLLM, and SGLang.
+        </p>
+      </section>
+
+      <section aria-labelledby="work-heading">
+        <h2 class="section-label" id="work-heading">Selected Work</h2>
+        <ul class="work-list">
+          <li class="work-item">
+            <div class="work-header">
+              <span class="work-title">
+                <a href="https://github.com/NVIDIA-NeMo/Switchyard" target="_blank" rel="noopener noreferrer">NVIDIA NeMo Switchyard</a>
+              </span>
+              <span class="work-tag">Rust · Orchestration</span>
+            </div>
+            <p class="work-desc">
+              Core contributor driving architecture, design, and rewrite into an embeddable Rust
+              multi-model orchestration library, alongside
+              <a href="https://github.com/NVIDIA-NeMo/Switchyard/blob/main/docs/routing_algorithms/composite_routing.md" target="_blank" rel="noopener noreferrer">unified routing</a>
+              and Decision Model integration.
+            </p>
+          </li>
+
+          <li class="work-item">
+            <div class="work-header">
+              <span class="work-title">Agentic AI Research</span>
+              <span class="work-tag">PyTorch · RL · Evals</span>
+            </div>
+            <p class="work-desc">
+              LoRA fine-tuning and calibration for mid-trajectory routing and cost forecasting,
+              label-free context compression, test-time RL
+              (<a href="https://arxiv.org/abs/2504.16084" target="_blank" rel="noopener noreferrer">TTRL</a>),
+              frontier cybersecurity benchmarks, and malleable Rust agent harnesses.
+            </p>
+          </li>
+
+          <li class="work-item">
+            <div class="work-header">
+              <span class="work-title">
+                <a href="https://github.com/ai-dynamo/dynamo" target="_blank" rel="noopener noreferrer">NVIDIA Dynamo</a>
+              </span>
+              <span class="work-tag">Disaggregated Serving</span>
+            </div>
+            <p class="work-desc">
+              Authored the initial streaming reasoning and tool-call parser stack across vLLM,
+              TensorRT-LLM, and SGLang, and brought up large MoE serving (DeepSeek R1/V3,
+              Nemotron Ultra, day-zero GPT-OSS).
+            </p>
+          </li>
+
+          <li class="work-item">
+            <div class="work-header">
+              <span class="work-title">
+                <a href="https://developer.nvidia.com/nim" target="_blank" rel="noopener noreferrer">NVIDIA NIM for LLMs</a>
+              </span>
+              <span class="work-tag">TensorRT-LLM · vLLM</span>
+            </div>
+            <p class="work-desc">
+              Core contributor to NVIDIA's LLM serving microservices, including persistent JIT
+              engine caching, stripped-engine refitting for fine-tuned models, and MoE LoRA serving.
+            </p>
+          </li>
+
+          <li class="work-item">
+            <div class="work-header">
+              <span class="work-title">Diffusion-LLM Runtime</span>
+              <span class="work-tag">Rust · Python · Prototype</span>
+            </div>
+            <p class="work-desc">
+              Co-built a prototype diffusion-LLM inference runtime with zero-copy GPU tensor
+              sharing between Rust memory management and Python forward passes.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="background-heading">
+        <h2 class="section-label" id="background-heading">Background</h2>
+        <ul class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-date">2023 – Present</span>
+            <div class="timeline-role">
+              <strong>NVIDIA</strong> &middot; Senior Research Engineer
+              <span class="timeline-meta">Santa Clara, CA &middot; Promoted from NCG &rarr; Research Engineer &rarr; Senior</span>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">2021 – 2022</span>
+            <div class="timeline-role">
+              <strong>NVIDIA</strong> &middot; Conversational AI SWE Intern
+              <span class="timeline-meta">Toronto, ON &middot; C++/libtorch NLP pipelines for <a href="https://developer.nvidia.com/riva" target="_blank" rel="noopener noreferrer">Riva Speech SDK</a></span>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">2019 – 2023</span>
+            <div class="timeline-role">
+              <strong>University of Toronto</strong> &middot; Honors BSc, Computer Science &amp; AI
+              <span class="timeline-meta">St. George Campus &middot; Graduated with High Distinction</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <span>Nachiket Bhatt</span>
+      <span>San Jose, CA</span>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("theme-toggle");
+      const root = document.documentElement;
+
+      function syncLabel() {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        btn.textContent = isDark ? "Light" : "Dark";
+      }
+
+      syncLabel();
+
+      btn.addEventListener("click", function () {
+        const isDark = root.getAttribute("data-theme") === "dark";
+        if (isDark) {
+          root.removeAttribute("data-theme");
+          localStorage.setItem("theme", "light");
+        } else {
+          root.setAttribute("data-theme", "dark");
+          localStorage.setItem("theme", "dark");
+        }
+        syncLabel();
+      });
+    })();
+  </script>
+</body>
+</html>
